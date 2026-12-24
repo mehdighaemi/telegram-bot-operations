@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:09,992
+A private Telegram bot sends a morning message, follows up if there is no reply, and reports every night. Two users only. Everyone else is ignored.
+
+2
+00:00:09,992 --> 00:00:19,476
+I operate it, and I am also the supervisor who receives a copy of every message. That is stated plainly: no third person, no independent oversight.
+
+3
+00:00:19,476 --> 00:00:28,248
+So the operations have to be evidence based. A missing copy is a signal. Silence is never treated as a conclusion about the user.
+
+4
+00:00:28,248 --> 00:00:36,308
+This package adds the monitoring layer: a health checker, heartbeat freshness, and missed schedule detection with a grace window.
+
+5
+00:00:36,308 --> 00:00:46,741
+Alerts are deduplicated, cooled down, and escalated if nobody acts. A recovery notice closes the loop. Plain text, so errors cannot break formatting.
+
+6
+00:00:46,741 --> 00:00:55,446
+Backups carry checksums for every file. A restore drill on sample data proved recovery, and a corrupted copy was detected.
+
+7
+00:00:55,446 --> 00:01:05,404
+One hundred eleven tests against a mock Telegram API. Honest status: private project, not a paying client, monitoring ready to deploy and verify live.

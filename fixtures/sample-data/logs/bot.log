@@ -1,0 +1,2 @@
+2026-01-15T08:01:00+01:00 INFO scheduled_send job=start_of_day copy_to_supervisor=yes
+2026-01-15T08:02:00+01:00 INFO poll ok updates=0

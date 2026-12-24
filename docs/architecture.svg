@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#0b1220"/>
+<text x="64" y="66" font-family="sans-serif" font-size="19" font-weight="bold" fill="#2dd4bf">TELEGRAM BOT OPERATIONS</text>
+<text x="64" y="116" font-family="sans-serif" font-size="44" font-weight="bold" fill="#f1f5f9">Architecture: watched, not just installed</text>
+<rect x="64" y="190" width="236" height="140" rx="18" fill="#131e33" stroke="#38bdf8" stroke-width="2"/>
+<text x="90" y="232" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">1  SCHEDULE</text>
+<text x="90" y="272" font-family="sans-serif" font-size="19" fill="#94a3b8">Scheduled start message</text>
+<text x="90" y="301" font-family="sans-serif" font-size="19" fill="#94a3b8">Scheduled follow-up</text>
+<text x="90" y="330" font-family="sans-serif" font-size="19" fill="#94a3b8">Nightly digest</text>
+<rect x="340" y="190" width="236" height="140" rx="18" fill="#131e33" stroke="#2dd4bf" stroke-width="2"/>
+<text x="366" y="232" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">2  ALLOWLIST</text>
+<text x="366" y="272" font-family="sans-serif" font-size="19" fill="#94a3b8">Exactly 2 users</text>
+<text x="366" y="301" font-family="sans-serif" font-size="19" fill="#94a3b8">Primary + supervisor</text>
+<text x="366" y="330" font-family="sans-serif" font-size="19" fill="#94a3b8">Strangers ignored</text>
+<rect x="616" y="190" width="236" height="140" rx="18" fill="#131e33" stroke="#2dd4bf" stroke-width="2"/>
+<text x="642" y="232" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">3  COPY</text>
+<text x="642" y="272" font-family="sans-serif" font-size="19" fill="#94a3b8">Every outgoing msg</text>
+<text x="642" y="301" font-family="sans-serif" font-size="19" fill="#94a3b8">Missing copy = signal</text>
+<text x="642" y="330" font-family="sans-serif" font-size="19" fill="#94a3b8">Agreed by both users</text>
+<rect x="892" y="190" width="324" height="140" rx="18" fill="#131e33" stroke="#fbbf24" stroke-width="2"/>
+<text x="918" y="232" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">4  HEARTBEAT</text>
+<text x="918" y="272" font-family="sans-serif" font-size="19" fill="#94a3b8">Written every poll</text>
+<text x="918" y="301" font-family="sans-serif" font-size="19" fill="#94a3b8">Stale over 180 s</text>
+<text x="918" y="330" font-family="sans-serif" font-size="19" fill="#94a3b8">Clock-skew warning</text>
+<rect x="340" y="380" width="236" height="140" rx="18" fill="#131e33" stroke="#4ade80" stroke-width="2"/>
+<text x="366" y="422" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">5  HEALTH</text>
+<text x="366" y="462" font-family="sans-serif" font-size="19" fill="#94a3b8">Missed/late/dup</text>
+<text x="366" y="491" font-family="sans-serif" font-size="19" fill="#94a3b8">15-min grace window</text>
+<text x="366" y="520" font-family="sans-serif" font-size="19" fill="#94a3b8">getMe + token env</text>
+<rect x="616" y="380" width="236" height="140" rx="18" fill="#131e33" stroke="#38bdf8" stroke-width="2"/>
+<text x="642" y="422" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">6  ALERTS</text>
+<text x="642" y="462" font-family="sans-serif" font-size="19" fill="#94a3b8">Dedupe + cooldown</text>
+<text x="642" y="491" font-family="sans-serif" font-size="19" fill="#94a3b8">L2 60 min, L3 4 h</text>
+<text x="642" y="520" font-family="sans-serif" font-size="19" fill="#94a3b8">Recovery notice</text>
+<rect x="892" y="380" width="324" height="140" rx="18" fill="#131e33" stroke="#fbbf24" stroke-width="2"/>
+<text x="918" y="422" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f1f5f9">BACKUP / RESTORE</text>
+<text x="918" y="462" font-family="sans-serif" font-size="19" fill="#94a3b8">SHA-256 manifest</text>
+<text x="918" y="491" font-family="sans-serif" font-size="19" fill="#94a3b8">Token never backed up</text>
+<text x="918" y="520" font-family="sans-serif" font-size="19" fill="#94a3b8">Monthly restore drill</text>
+<text x="64" y="600" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f1f5f9">Every send is copied to the supervisor; silence is a signal.</text>
+<text x="64" y="640" font-family="sans-serif" font-size="18" fill="#94a3b8">Anonymized case study + tested ops code (mock Telegram API). Monitoring not yet live.</text></svg>

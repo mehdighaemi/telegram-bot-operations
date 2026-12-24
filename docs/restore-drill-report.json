@@ -1,0 +1,13 @@
+{
+  "drill_at": "2026-12-24T15:20:11.963748+00:00",
+  "source": "fixtures/sample-data",
+  "files_backed_up": 8,
+  "archive_bytes": 2382,
+  "archive_sha256": "b40f199e73b9fd13c145f96a74c1c131610afdb44706ba8bf3b486a14455fb1c",
+  "verify_ok": true,
+  "verify_checked": 8,
+  "restored_count": 8,
+  "post_restore_mismatches": [],
+  "corrupt_copy_detected": true,
+  "ok": true
+}

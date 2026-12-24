@@ -1,0 +1,13 @@
+# Example systemd units - adapt paths/user. Install the .service and
+# .timer, then: systemctl daemon-reload && systemctl enable --now bot-healthcheck.timer
+[Unit]
+Description=Telegram bot health check
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=botops
+WorkingDirectory=/opt/bot-ops
+# Token via a credential file with 0600 permissions, never in the unit:
+EnvironmentFile=/etc/bot-ops/bot.env
+ExecStart=/usr/bin/python3 -m app.healthcheck --config config.json --heartbeat state/heartbeat.json --markers state/sent-markers.json --last-reply state/last-reply.json --backups backups/ --alert-state state/alerts.json --alert-chat-id <SUPERVISOR_CHAT_ID>

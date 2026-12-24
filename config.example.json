@@ -1,0 +1,43 @@
+{
+  "_comment": "EXAMPLE ONLY - every value is fictional or a placeholder, including the schedule times and timezone (set your own per deployment; the private deployment's exact times are not published). Exactly two allowlisted users. The bot token is NEVER stored here: token_env_var names the environment variable / host secret that holds it.",
+  "allowlist": [
+    {
+      "role": "primary_user",
+      "user_id": "<PRIMARY_USER_ID>"
+    },
+    {
+      "role": "supervisor_operator",
+      "user_id": "<SUPERVISOR_USER_ID>"
+    }
+  ],
+  "deployment": {
+    "check_interval_minutes": 1,
+    "message_checking": "polling",
+    "platform": "Telegram Bot API",
+    "timezone": "UTC",
+    "token_env_var": "TELEGRAM_BOT_TOKEN"
+  },
+  "logging": {
+    "keep_rotated_files": 14,
+    "retention_days": 30,
+    "rotate_max_bytes": 1048576
+  },
+  "monitoring": {
+    "alert_cooldown_minutes": 30,
+    "backup_max_age_hours": 192,
+    "escalate_after_minutes": 60,
+    "heartbeat_stale_after_seconds": 180,
+    "schedule_grace_minutes": 15
+  },
+  "roles_note": "In the private deployment behind the case study the supervisor and the operator are the same person, who receives the supervisor copy of every outgoing message and the nightly digest; the primary user is the second authorized user. In a client deployment the supervisor/client is normally a separate person from the operator.",
+  "routing": {
+    "copy_and_digest_agreed_with_both_users": true,
+    "nightly_digest_to_supervisor": true,
+    "supervisor_copy_of_every_outgoing_message": true
+  },
+  "schedule_local_time": {
+    "nightly_digest": "22:30",
+    "silence_follow_up": "11:00",
+    "start_of_day": "09:00"
+  }
+}

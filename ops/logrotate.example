@@ -1,0 +1,12 @@
+# Host alternative to app.core.rotate_logs - adapt paths.
+# Policy: rotate at 1 MiB or daily, gzip, keep 14, prune after 30 days.
+/opt/bot-ops/logs/*.log {
+    daily
+    size 1M
+    rotate 14
+    maxage 30
+    compress
+    missingok
+    notifempty
+    copytruncate
+}

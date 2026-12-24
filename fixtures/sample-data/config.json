@@ -1,0 +1,1 @@
+{"_comment": "FICTIONAL sample data for the backup/restore drill. IDs are invented.", "allowlist": [{"role": "primary_user", "user_id": 111111}, {"role": "supervisor_operator", "user_id": 222222}], "schedule_local_time": {"start_of_day": "09:00", "silence_follow_up": "11:00", "nightly_digest": "22:30"}}

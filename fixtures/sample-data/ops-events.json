@@ -1,0 +1,3 @@
+[{"type": "scheduled_sent", "job": "start_of_day", "date": "2026-01-15"},
+ {"type": "scheduled_sent", "job": "nightly_digest", "date": "2026-01-15"},
+ {"type": "backup", "date": "2026-01-15"}]

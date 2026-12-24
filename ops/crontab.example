@@ -1,0 +1,6 @@
+# Example only - adapt paths/user. Token comes from the host secret store
+# or a root/operator-only environment file, never from this crontab.
+# Health check every 5 minutes (alerts to the supervisor chat):
+*/5 * * * * cd /opt/bot-ops && TELEGRAM_BOT_TOKEN="$(cat /run/secrets/telegram_bot_token)" python3 -m app.healthcheck --config config.json --heartbeat state/heartbeat.json --markers state/sent-markers.json --last-reply state/last-reply.json --backups backups/ --alert-state state/alerts.json --alert-chat-id <SUPERVISOR_CHAT_ID> >> logs/healthcheck.log 2>&1
+# Weekly backup (Sundays 04:30) + verification:
+30 4 * * 0 cd /opt/bot-ops && python3 -m app.backup_restore backup --source data/ --dest backups/bot-$(date +\%F).zip && python3 -m app.backup_restore verify --archive backups/bot-$(date +\%F).zip >> logs/backup.log 2>&1
