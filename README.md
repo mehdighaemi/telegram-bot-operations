@@ -1,5 +1,9 @@
 # Telegram Bot Operations — a bot that is watched, not just installed
 
+![Cover](docs/cover.png)
+
+**▶ [Watch the narrated demo](docs/demo.mp4)** — animated explainer with synthetic English voice-over and burned captions (not a screen recording, not a client result).
+
 **A bot that is watched, not just installed.** An anonymized case study
 of a private two-user assistant Telegram bot I set up and operate for
 two authorized users — one primary user, and me. **I hold both
